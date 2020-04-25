@@ -27,7 +27,7 @@ git checkout -b feature-branch
 git push -u
 ```
 
-7. Go to the [repository](https://github.com/coder13/letscube) and make a Pull Request
+7. Go to the [repository](https://github.com/coder13/letscube) and make a Pull Request to the `dev` branch.
 
 # Installing and Running:
 
