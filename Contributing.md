@@ -59,3 +59,11 @@ Both the client and the server use eslint and a slight variation of [airbnb's st
 # Tests
 
 LetsCube is currently using Jest and Enzyme for testing. Right now there is very minimal tests but I would like to add much more coverage in time. For any complicated computational code, it should be tested to make sure there are no errors.
+
+# Nit picky stuff:
+
+This project uses React: A component should be made whenever something gets too complicated (like with the timesTable) or if it's going to be used repeatedly. 
+
+Redux: I'd like to keep the number of reducers relatively low. Please get in contact with me before adding another reducer.
+
+Socket.IO: A common code pattern I found myself using is socket events to send information from a client and a separate event to echo the data to clients. If not done properly and one event was used for both, an infinite loop would happen. Take this into consideration when creating events that echo to other users.
